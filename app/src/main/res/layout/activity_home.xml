@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_margin="20dp"
@@ -7,6 +8,16 @@
     android:layout_height="match_parent"
     tools:context=".home.HomeActivity"
     android:id="@+id/main">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="0dp"
+        android:background="?android:attr/colorPrimary"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:titleTextColor="@android:color/white" />
 
     <TextView
         android:id="@+id/tvWorkout"
@@ -24,12 +35,12 @@
 
     <TextView
         android:id="@+id/tvUserName"
-        android:layout_width="398dp"
+        android:layout_width="wrap_content"
         android:layout_height="50dp"
         android:layout_alignParentStart="true"
         android:layout_alignParentTop="true"
-        android:layout_marginStart="11dp"
-        android:layout_marginTop="25dp"
+        android:layout_marginStart="107dp"
+        android:layout_marginTop="40dp"
         android:clickable="true"
         android:text="TextView"
         android:textColor="#6AA3F1"
@@ -51,13 +62,13 @@
 
     <ImageView
         android:id="@+id/ivCalories"
-        android:src="@drawable/images"
         android:layout_width="50dp"
         android:layout_height="50dp"
         android:layout_below="@+id/textView7"
-        android:layout_marginStart="25dp"
+        android:layout_marginStart="9dp"
         android:layout_marginTop="23dp"
-        android:layout_toEndOf="@+id/tvActivity" />
+        android:layout_toEndOf="@+id/tvActivity"
+        android:src="@drawable/images" />
 
     <TextView
         android:id="@+id/textView7"
@@ -93,8 +104,8 @@
         android:layout_width="100dp"
         android:layout_height="wrap_content"
         android:layout_below="@+id/textView11"
-        android:layout_marginStart="10dp"
-        android:layout_marginTop="0dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="4dp"
         android:layout_toEndOf="@+id/imageView5"
         android:text="" />
 
@@ -125,9 +136,9 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_alignTop="@+id/imageView5"
-        android:layout_marginStart="10dp"
         android:layout_marginTop="0dp"
-        android:layout_toEndOf="@+id/imageView5"
+        android:layout_marginEnd="13dp"
+        android:layout_toStartOf="@+id/ivCalories"
         android:text="Total Duration"
         android:textColor="@color/black"
         android:textStyle="italic" />
@@ -142,7 +153,7 @@
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/rvWorkouts"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:layout_below="@+id/tvWorkout"
             android:layout_alignParentStart="true"
             android:layout_marginStart="14dp"
@@ -152,38 +163,39 @@
             android:foregroundTint="#FFFFFF" />
     </LinearLayout>
 
-    <Button
-        android:id="@+id/Achivement"
-        android:layout_width="wrap_content"
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/Achievement"
+        android:layout_width="165dp"
         android:layout_height="wrap_content"
-        android:layout_alignParentBottom="true"
+        android:layout_above="@+id/toolbar"
+        android:backgroundTint="#CB05FF"
+        android:textColor="@color/white"
+        android:layout_marginBottom="0dp"
         android:gravity="center"
-        android:layout_marginBottom="30dp"
-        android:text="ACHIVEMENT"
+        android:text="ACHIEVEMENT"
         android:textSize="15dp" />
 
-    <Button
-        android:id="@+id/home"
-        android:layout_width="wrap_content"
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/history"
+        android:layout_width="165dp"
+        android:backgroundTint="#CB05FF"
         android:layout_height="wrap_content"
-        android:layout_alignParentBottom="true"
-        android:gravity="center"
-        android:layout_marginBottom="30dp"
-        android:layout_marginLeft="155dp"
-        android:text="HISTRY"
-        android:textSize="15dp"
-        />
-    <Button
-        android:id="@+id/histry"
+        android:layout_above="@+id/toolbar"
+        android:textColor="@color/white"
         android:layout_alignParentEnd="true"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="0dp"
         android:gravity="center"
-        android:layout_marginBottom="30dp"
-        android:layout_marginLeft="250dp"
-        android:text="HISTRY"
-        android:textSize="15dp" />
+        android:text="HISTORY"
+        android:textSize="18dp" />
+
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="20dp"
+        android:clickable="true"
+        android:id="@+id/image"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:src="@drawable/cycle" />
 
 
 </RelativeLayout>

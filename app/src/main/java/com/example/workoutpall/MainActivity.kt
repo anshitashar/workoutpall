@@ -7,7 +7,6 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.example.workoutpall.databinding.ActivityMainBinding
 import com.example.workoutpall.home.HomeActivity
-import com.google.android.material.button.MaterialButton
 import com.google.firebase.auth.FirebaseAuth
 
 class MainActivity : AppCompatActivity() {
@@ -33,9 +32,6 @@ class MainActivity : AppCompatActivity() {
             val intent = Intent(this, LoginActivity::class.java)
             startActivity(intent)
         }
-
-            super.onStart()
-
             if(firebaseAuth.currentUser != null){
                 val intent = Intent(this, HomeActivity::class.java)
                 startActivity(intent)

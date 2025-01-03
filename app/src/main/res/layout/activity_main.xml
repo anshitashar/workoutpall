@@ -9,12 +9,14 @@
     tools:context=".MainActivity">
 
 
-    <com.google.android.material.button.MaterialButton
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/logins"
         android:layout_width="150dp"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="125dp"
         android:gravity="center"
+        android:backgroundTint="#AE2ED0"
+        android:textColor="@color/white"
         android:text="LOGIN"
         android:textSize="20dp"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -24,16 +26,18 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.6">
 
-    </com.google.android.material.button.MaterialButton>
+    </androidx.appcompat.widget.AppCompatButton>
 
-    <com.google.android.material.button.MaterialButton
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/registered"
         android:layout_width="150dp"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="125dp"
         android:gravity="center"
+        android:backgroundTint="#AE2ED0"
         android:text="REGISTER"
         android:textSize="20dp"
+        android:textColor="@color/white"
         app:layout_constraintBottom_toBottomOf="@+id/logins"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.501"
@@ -41,7 +45,7 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.791">
 
-    </com.google.android.material.button.MaterialButton>
+    </androidx.appcompat.widget.AppCompatButton>
 
 
 

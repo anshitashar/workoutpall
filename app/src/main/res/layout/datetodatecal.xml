@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="200dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center"
+    android:backgroundTint="#E3C5EB"
+    android:id="@+id/daydata"
+    android:layout_height="200dp">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical">
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/daycal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#6B0AD9"
+            android:textSize="15dp"
+            android:text="calories"/>
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/timerr"
+            android:layout_marginTop="15dp"
+            android:textColor="#6B0AD9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="15dp"
+            android:text="time"/>
+
+    </LinearLayout>
+
+
+</androidx.cardview.widget.CardView>
