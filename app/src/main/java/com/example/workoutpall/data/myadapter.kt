@@ -24,7 +24,7 @@ class myadapter(
         val current=arrayList[position]
         holder.itemView.id=current.id
         holder.workoutname.text=current.WorkOutName
-        holder.timer.text=current.Timestamp.toString()
+        holder.timer.text=(current.Timestamp/60).toString()+"min"
         holder.Calories.text=current.Calories.toString()
         holder.date.text=current.date
 
