@@ -37,8 +37,8 @@ class HomeActivity : AppCompatActivity() {
         userinfo.addOnSuccessListener { document->
             binding.tvUserName.text="Hiii!  "+document.getString("name")
         }
-        val heading = arrayOf("Cycling","Walking","Running","Skipping","Stretching","Aerobics","Yoga","Squats")
-        val image = arrayOf(R.drawable.cycle,R.drawable.walking,R.drawable.running,R.drawable.skipping,R.drawable.walking,R.drawable.running,R.drawable.yoga,R.drawable.running)
+        val heading = arrayOf("Cycling","Walking","Running","Skipping","Stretching","Aerobics","Yoga")
+        val image = arrayOf(R.drawable.cycle,R.drawable.walking,R.drawable.running,R.drawable.skipping,R.drawable.stretch,R.drawable.walking,R.drawable.yoga)
         recycler=findViewById(R.id.rvWorkouts)
         arrayList = arrayListOf<homedata>()
 
