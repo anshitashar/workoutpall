@@ -27,7 +27,6 @@ class Timer:AppCompatActivity() {
     private var currentTime: Int = 0  // will be used to store the current time on the chronometer
     private lateinit var startTime: Date  // stores the date, and time of the started workout
     private lateinit var finishTime: Date  // stores the date and time of the finished workout
-    private lateinit var progressBar: ProgressBar
 
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -44,7 +43,6 @@ class Timer:AppCompatActivity() {
         startStopButton = findViewById(R.id.btnStart_stop)
         resetButton = findViewById(R.id.btnReset)
         finishWorkoutButton = findViewById(R.id.btnFinish)
-        progressBar = findViewById(R.id.circleProgress)
         binding.tvWorkout.text="A"
 
         startStopButton.setOnClickListener {
@@ -64,9 +62,7 @@ class Timer:AppCompatActivity() {
             Log.e(TAG, (elapsedMillis / 1000).toString())
             var timerSeconds = (elapsedMillis / 1000).toInt()
             var finalTimerSeconds = if (timerSeconds > 60) timerSeconds % 60 else timerSeconds
-
             Log.e(TAG, (finalTimerSeconds * 1.666).toString())
-            progressBar.progress = (finalTimerSeconds * 1.666).toInt()
         }
     }
 

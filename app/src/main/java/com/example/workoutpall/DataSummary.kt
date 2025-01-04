@@ -71,6 +71,9 @@ class DataSummary : AppCompatActivity() {
             }else if (heading=="Stretching"){
                 val cal=((finalTime*3* weight!!)/3600).toInt()
                 binding.tvCaloriesDisplay.text= cal.toString()
+            }else {
+                val cal=((finalTime*9* weight!!)/3600).toInt()
+                binding.tvCaloriesDisplay.text= cal.toString()
             }
 
         }
